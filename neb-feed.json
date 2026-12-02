@@ -1,18 +1,24 @@
 {
-  "updated_at": "2026-12-01T23:53:42Z",
+  "updated_at": "2026-12-02T20:52:02Z",
   "price": {
-    "usd": 0.2,
-    "change_24h": "-25.93%",
-    "volume_24h": 11405.39,
+    "usd": 0.185,
+    "change_24h": "-21.28%",
+    "volume_24h": 6725.2,
     "source": "SafeTrade",
     "live": true
   },
   "miners": {
     "invminer": {
-      "version": "v2.2.0.46",
-      "published_at": null,
-      "url": "https://github.com/getrigeos/INVminer-Release/releases/tag/v2.2.0.46",
-      "assets": {}
+      "version": "v2.2.0.47",
+      "published_at": "2026-12-02T17:27:31Z",
+      "url": "https://github.com/getrigeos/INVminer-Release/releases/tag/v2.2.0.47",
+      "assets": {
+        "hiveos": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.47/invminer-2.2.0.47.tar.gz",
+        "linux_cuda12": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.47/invminer-v2.2.0.47-linux-x86_64-cuda12.tar.gz",
+        "linux_cuda13": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.47/invminer-v2.2.0.47-linux-x86_64-cuda13.tar.gz",
+        "windows": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.47/invminer-v2.2.0.47-windows-x86_64.zip",
+        "windows_version": "v2.2.0.47"
+      }
     },
     "official": {
       "version": "v1.0.12",
@@ -21,9 +27,9 @@
       "assets": {}
     },
     "axehub": {
-      "version": "v2.2.0",
-      "published_at": "2026-12-01T06:41:52Z",
-      "url": "https://github.com/dwespl/axehub-miner/releases/tag/v2.2.0",
+      "version": "v2.2.1",
+      "published_at": "2026-12-02T18:37:37Z",
+      "url": "https://github.com/dwespl/axehub-miner/releases/tag/v2.2.1",
       "assets": {}
     },
     "wildrig": {
