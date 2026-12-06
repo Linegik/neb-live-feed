@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T18:58:03Z",
+  "updated_at": "2026-12-06T00:53:46Z",
   "price": {
-    "usd": 0.144,
-    "change_24h": "-16.76%",
-    "volume_24h": 4910.18,
+    "usd": 0.142,
+    "change_24h": "+1.43%",
+    "volume_24h": 3894.56,
     "source": "SafeTrade",
     "live": true
   },
@@ -33,9 +33,9 @@
       "assets": {}
     },
     "wildrig": {
-      "version": "1.0.7",
-      "published_at": "2026-11-27T10:32:51Z",
-      "url": "https://github.com/andru-kun/wildrig-ng/releases/tag/1.0.7",
+      "version": "1.0.8",
+      "published_at": "2026-12-05T19:45:05Z",
+      "url": "https://github.com/andru-kun/wildrig-ng/releases/tag/1.0.8",
       "assets": {}
     },
     "nebx": {
