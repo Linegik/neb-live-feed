@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-10T05:53:29Z",
+  "updated_at": "2026-12-10T22:12:36Z",
   "price": {
-    "usd": 0.299,
-    "change_24h": "+6.41%",
-    "volume_24h": 23124.74,
+    "usd": 0.318,
+    "change_24h": "-14.05%",
+    "volume_24h": 13301.3,
     "source": "SafeTrade",
     "live": true
   },
   "miners": {
     "invminer": {
-      "version": "v2.2.0.57",
-      "published_at": "2026-12-10T05:50:16Z",
-      "url": "https://github.com/getrigeos/INVminer-Release/releases/tag/v2.2.0.57",
+      "version": "v2.2.0.58",
+      "published_at": "2026-12-10T19:59:56Z",
+      "url": "https://github.com/getrigeos/INVminer-Release/releases/tag/v2.2.0.58",
       "assets": {
-        "hiveos": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.57/invminer-2.2.0.57.tar.gz",
-        "linux_cuda12": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.57/invminer-v2.2.0.57-linux-x86_64-cuda12.tar.gz",
-        "linux_cuda13": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.57/invminer-v2.2.0.57-linux-x86_64-cuda13.tar.gz",
-        "windows": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.57/invminer-v2.2.0.57-windows-x86_64.zip",
-        "windows_version": "v2.2.0.57"
+        "hiveos": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.58/invminer-2.2.0.58.tar.gz",
+        "linux_cuda12": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.58/invminer-v2.2.0.58-linux-x86_64-cuda12.tar.gz",
+        "linux_cuda13": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.58/invminer-v2.2.0.58-linux-x86_64-cuda13.tar.gz",
+        "windows": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.2.0.58/invminer-v2.2.0.58-windows-x86_64.zip",
+        "windows_version": "v2.2.0.58"
       }
     },
     "official": {
@@ -33,9 +33,9 @@
       "assets": {}
     },
     "wildrig": {
-      "version": "1.0.10",
-      "published_at": "2026-12-09T20:13:44Z",
-      "url": "https://github.com/andru-kun/wildrig-ng/releases/tag/1.0.10",
+      "version": "1.0.11",
+      "published_at": "2026-12-10T21:22:48Z",
+      "url": "https://github.com/andru-kun/wildrig-ng/releases/tag/1.0.11",
       "assets": {}
     },
     "nebx": {
