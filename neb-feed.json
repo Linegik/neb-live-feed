@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14T00:07:56Z",
+  "updated_at": "2026-12-14T14:02:17Z",
   "price": {
-    "usd": 0.28,
-    "change_24h": "-17.16%",
-    "volume_24h": 15807.24,
+    "usd": 0.259,
+    "change_24h": "-17.52%",
+    "volume_24h": 13992.11,
     "source": "SafeTrade",
     "live": true
   },
@@ -27,9 +27,9 @@
       "assets": {}
     },
     "axehub": {
-      "version": "v2.4.0",
-      "published_at": "2026-12-13T16:33:26Z",
-      "url": "https://github.com/dwespl/axehub-miner/releases/tag/v2.4.0",
+      "version": "v2.4.1",
+      "published_at": "2026-12-14T06:11:21Z",
+      "url": "https://github.com/dwespl/axehub-miner/releases/tag/v2.4.1",
       "assets": {}
     },
     "wildrig": {
