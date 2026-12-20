@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19T22:28:23Z",
+  "updated_at": "2026-12-20T01:22:56Z",
   "price": {
-    "usd": 0.162,
-    "change_24h": "-10.99%",
-    "volume_24h": 5922.86,
+    "usd": 0.159,
+    "change_24h": "-3.64%",
+    "volume_24h": 4369.26,
     "source": "SafeTrade",
     "live": true
   },
