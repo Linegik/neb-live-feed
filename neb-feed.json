@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T21:39:10Z",
+  "updated_at": "2026-12-24T01:56:24Z",
   "price": {
-    "usd": 0.148,
-    "change_24h": "+0.68%",
-    "volume_24h": 4816.08,
+    "usd": 0.128,
+    "change_24h": "-15.23%",
+    "volume_24h": 6112.24,
     "source": "SafeTrade",
-    "live": false
+    "live": true
   },
   "miners": {
     "invminer": {
