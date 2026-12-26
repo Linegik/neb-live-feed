@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-26T07:10:06Z",
+  "updated_at": "2026-12-26T14:12:25Z",
   "price": {
-    "usd": 0.133,
-    "change_24h": "-10.74%",
-    "volume_24h": 4523.36,
+    "usd": 0.127,
+    "change_24h": "-10.56%",
+    "volume_24h": 4522.77,
     "source": "SafeTrade",
     "live": true
   },
   "miners": {
     "invminer": {
-      "version": "v2.3.0.26",
-      "published_at": "2026-12-24T18:15:07Z",
-      "url": "https://github.com/getrigeos/INVminer-Release/releases/tag/v2.3.0.26",
+      "version": "v2.3.1.0",
+      "published_at": "2026-12-26T11:18:39Z",
+      "url": "https://github.com/getrigeos/INVminer-Release/releases/tag/v2.3.1.0",
       "assets": {
-        "hiveos": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.0.26/invminer-2.3.0.26.tar.gz",
-        "linux_cuda12": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.0.26/invminer-v2.3.0.26-linux-x86_64-cuda12.tar.gz",
-        "linux_cuda13": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.0.26/invminer-v2.3.0.26-linux-x86_64-cuda13.tar.gz",
-        "windows": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.0.26/invminer-v2.3.0.26-windows-x86_64.zip",
-        "windows_version": "v2.3.0.26"
+        "hiveos": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.1.0/invminer-2.3.1.0.tar.gz",
+        "linux_cuda12": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.1.0/invminer-v2.3.1.0-linux-x86_64-cuda12.tar.gz",
+        "linux_cuda13": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.1.0/invminer-v2.3.1.0-linux-x86_64-cuda13.tar.gz",
+        "windows": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.1.0/invminer-v2.3.1.0-windows-x86_64.zip",
+        "windows_version": "v2.3.1.0"
       }
     },
     "official": {
@@ -27,9 +27,9 @@
       "assets": {}
     },
     "axehub": {
-      "version": "v2.7.0",
-      "published_at": "2026-12-25T18:31:50Z",
-      "url": "https://github.com/dwespl/axehub-miner/releases/tag/v2.7.0",
+      "version": "v2.7.1",
+      "published_at": "2026-12-26T13:24:14Z",
+      "url": "https://github.com/dwespl/axehub-miner/releases/tag/v2.7.1",
       "assets": {}
     },
     "wildrig": {
