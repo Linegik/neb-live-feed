@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-28T16:57:55Z",
+  "updated_at": "2026-12-29T00:57:16Z",
   "price": {
     "usd": 0.116,
-    "change_24h": "-7.20%",
-    "volume_24h": 3915.64,
+    "change_24h": "-7.94%",
+    "volume_24h": 3355.33,
     "source": "SafeTrade",
     "live": true
   },
   "miners": {
     "invminer": {
-      "version": "v2.3.1.0",
-      "published_at": "2026-12-26T11:18:39Z",
-      "url": "https://github.com/getrigeos/INVminer-Release/releases/tag/v2.3.1.0",
+      "version": "v2.3.2.0",
+      "published_at": "2026-12-28T21:14:14Z",
+      "url": "https://github.com/getrigeos/INVminer-Release/releases/tag/v2.3.2.0",
       "assets": {
-        "hiveos": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.1.0/invminer-2.3.1.0.tar.gz",
-        "linux_cuda12": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.1.0/invminer-v2.3.1.0-linux-x86_64-cuda12.tar.gz",
-        "linux_cuda13": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.1.0/invminer-v2.3.1.0-linux-x86_64-cuda13.tar.gz",
-        "windows": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.1.0/invminer-v2.3.1.0-windows-x86_64.zip",
-        "windows_version": "v2.3.1.0"
+        "hiveos": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.2.0/invminer-2.3.2.0.tar.gz",
+        "linux_cuda12": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.2.0/invminer-v2.3.2.0-linux-x86_64-cuda12.tar.gz",
+        "linux_cuda13": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.2.0/invminer-v2.3.2.0-linux-x86_64-cuda13.tar.gz",
+        "windows": "https://github.com/getrigeos/INVminer-Release/releases/download/v2.3.2.0/invminer-v2.3.2.0-windows-x86_64.zip",
+        "windows_version": "v2.3.2.0"
       }
     },
     "official": {
