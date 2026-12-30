@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30T17:55:47Z",
+  "updated_at": "2026-12-30T23:25:49Z",
   "price": {
-    "usd": 0.109,
-    "change_24h": "-12.80%",
-    "volume_24h": 3579.4,
+    "usd": 0.129,
+    "change_24h": "+4.88%",
+    "volume_24h": 5036.72,
     "source": "SafeTrade",
     "live": true
   },
@@ -27,15 +27,15 @@
       "assets": {}
     },
     "axehub": {
-      "version": "v2.9.1",
-      "published_at": "2026-12-30T14:37:31Z",
-      "url": "https://github.com/dwespl/axehub-miner/releases/tag/v2.9.1",
+      "version": "v2.9.2",
+      "published_at": "2026-12-30T20:49:57Z",
+      "url": "https://github.com/dwespl/axehub-miner/releases/tag/v2.9.2",
       "assets": {}
     },
     "wildrig": {
-      "version": "1.0.16",
-      "published_at": "2026-12-26T16:58:16Z",
-      "url": "https://github.com/andru-kun/wildrig-ng/releases/tag/1.0.16",
+      "version": "1.0.17",
+      "published_at": "2026-12-30T19:00:13Z",
+      "url": "https://github.com/andru-kun/wildrig-ng/releases/tag/1.0.17",
       "assets": {}
     },
     "nebx": {
